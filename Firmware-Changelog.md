@@ -1,5 +1,3 @@
-# Firmware-Changelog
-
 ## 23.11.2026
 
 - Konfigurationsfelder für die zuletzt geschriebene Map (ID und Schreibdatum) hinzugefügt und in TunerStudio ausgeblendet. Die schreibgeschützten Felder aus dem OTP-Speicher um OpenBLT-Version, Herstellerkennung und Datum der Erstprogrammierung erweitert und das Programmier-Skript `bin/make_hw_rev_otp.py` entsprechend angepasst (DP-33).
